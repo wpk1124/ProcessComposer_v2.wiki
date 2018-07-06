@@ -13,3 +13,6 @@
   * constraint-based model (process.mzn)
   * sample process specification (simple_process.dzn)
 * structure_id.mzn - MiniZinc constraint-based model for gateway structure identification (executed by the Java application)
+
+## External libraries used in project
+* [JUNG](http://jung.sourceforge.net/) - Java Universal Network/Graph Framework
